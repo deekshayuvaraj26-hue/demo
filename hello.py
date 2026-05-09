@@ -1,1 +1,1 @@
-print("hellow ksit git workshop") 
+print("hello world ksit git workshop") 
